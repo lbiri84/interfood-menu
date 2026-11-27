@@ -1,574 +1,10 @@
 {
- "fetchedAt": "2026-11-20T07:38:02.567Z",
+ "fetchedAt": "2026-11-27T14:57:27.017Z",
  "currentWeek": {
   "year": 2026,
-  "week": 48
+  "week": 49
  },
  "weeks": [
-  {
-   "year": 2026,
-   "week": 48,
-   "range": "2026.11.23–11.27",
-   "days": [
-    {
-     "key": "hetfo",
-     "label": "Hétfő",
-     "date": "2026.11.23."
-    },
-    {
-     "key": "szerda",
-     "label": "Szerda",
-     "date": "2026.11.25."
-    },
-    {
-     "key": "pentek",
-     "label": "Péntek",
-     "date": "2026.11.27."
-    }
-   ],
-   "items": [
-    {
-     "id": 40921,
-     "code": "SP1",
-     "cat": "Sport és egészség",
-     "day": "hetfo",
-     "name": "Királyrák tejszínes zöldséges spagettivel",
-     "veg": false,
-     "kcal": 658,
-     "price": "2140 Ft"
-    },
-    {
-     "id": 40923,
-     "code": "SP1",
-     "cat": "Sport és egészség",
-     "day": "szerda",
-     "name": "Fehérborban posírozott vörössügér, hüvelyes zöldborsó, steak burgonya",
-     "veg": false,
-     "kcal": 607,
-     "price": "2495 Ft"
-    },
-    {
-     "id": 40925,
-     "code": "SP1",
-     "cat": "Sport és egészség",
-     "day": "pentek",
-     "name": "Pikáns marhaszeletek avokádós dippel, sült zellerrel, édesburgonyával",
-     "veg": false,
-     "kcal": 798,
-     "price": "3220 Ft"
-    },
-    {
-     "id": 40942,
-     "code": "L1K",
-     "cat": "Kis Leves",
-     "day": "hetfo",
-     "name": "Zöldborsós csirkeragu leves",
-     "veg": false,
-     "kcal": 381,
-     "price": "965 Ft"
-    },
-    {
-     "id": 40944,
-     "code": "L1K",
-     "cat": "Kis Leves",
-     "day": "szerda",
-     "name": "Májgaluska leves",
-     "veg": false,
-     "kcal": 147,
-     "price": "720 Ft"
-    },
-    {
-     "id": 40946,
-     "code": "L1K",
-     "cat": "Kis Leves",
-     "day": "pentek",
-     "name": "Gulyásleves",
-     "veg": false,
-     "kcal": 294,
-     "price": "1050 Ft"
-    },
-    {
-     "id": 40953,
-     "code": "L2K",
-     "cat": "Kis Leves",
-     "day": "hetfo",
-     "name": "Tejfölös gombaleves",
-     "veg": true,
-     "kcal": 222,
-     "price": "790 Ft"
-    },
-    {
-     "id": 40955,
-     "code": "L2K",
-     "cat": "Kis Leves",
-     "day": "szerda",
-     "name": "Paradicsomleves",
-     "veg": true,
-     "kcal": 357,
-     "price": "740 Ft"
-    },
-    {
-     "id": 40957,
-     "code": "L2K",
-     "cat": "Kis Leves",
-     "day": "pentek",
-     "name": "Sajtos-tejszínes brokkoli krémleves, pirított zsemlekockák",
-     "veg": true,
-     "kcal": 309,
-     "price": "795 Ft"
-    },
-    {
-     "id": 40963,
-     "code": "L3K",
-     "cat": "Kis Leves",
-     "day": "hetfo",
-     "name": "Tejszínes őszibarackleves",
-     "veg": true,
-     "kcal": 288,
-     "price": "790 Ft"
-    },
-    {
-     "id": 40965,
-     "code": "L3K",
-     "cat": "Kis Leves",
-     "day": "szerda",
-     "name": "Tejszínes meggyleves",
-     "veg": true,
-     "kcal": 282,
-     "price": "895 Ft"
-    },
-    {
-     "id": 40967,
-     "code": "L3K",
-     "cat": "Kis Leves",
-     "day": "pentek",
-     "name": "Görög gyümölcsleves",
-     "veg": true,
-     "kcal": 336,
-     "price": "890 Ft"
-    },
-    {
-     "id": 41293,
-     "code": "Z1K",
-     "cat": "Zero kis leves",
-     "day": "hetfo",
-     "name": "Karfiolkrémleves csirkecsíkokkal",
-     "veg": false,
-     "kcal": 230,
-     "price": "1075 Ft"
-    },
-    {
-     "id": 41295,
-     "code": "Z1K",
-     "cat": "Zero kis leves",
-     "day": "szerda",
-     "name": "Citromos sertésraguleves zöldségekkel gazdagon",
-     "veg": false,
-     "kcal": 253,
-     "price": "950 Ft"
-    },
-    {
-     "id": 41297,
-     "code": "Z1K",
-     "cat": "Zero kis leves",
-     "day": "pentek",
-     "name": "Borjúgulyás zöldséggel gazdagon",
-     "veg": false,
-     "kcal": 258,
-     "price": "1180 Ft"
-    },
-    {
-     "id": 40983,
-     "code": "E2K",
-     "cat": "Fitness és alakbarát kis adag",
-     "day": "hetfo",
-     "name": "Sajtos csirkesaslik, párolt bébirépa",
-     "veg": false,
-     "kcal": 450,
-     "price": "1695 Ft"
-    },
-    {
-     "id": 40985,
-     "code": "E2K",
-     "cat": "Fitness és alakbarát kis adag",
-     "day": "szerda",
-     "name": "Füstöltsajttal ropogósra sült pulykamell, párolt bébirépa, zöldborsó",
-     "veg": false,
-     "kcal": 384,
-     "price": "1580 Ft"
-    },
-    {
-     "id": 40987,
-     "code": "E2K",
-     "cat": "Fitness és alakbarát kis adag",
-     "day": "pentek",
-     "name": "Grill csirkecomb (bőr nélkül), almás párolt káposzta",
-     "veg": false,
-     "kcal": 405,
-     "price": "1395 Ft"
-    },
-    {
-     "id": 40993,
-     "code": "E3K",
-     "cat": "Fitness és alakbarát kis adag",
-     "day": "hetfo",
-     "name": "Grillezett karaj pirított gombával,paradicsomos bulgurral",
-     "veg": false,
-     "kcal": 532,
-     "price": "975 Ft"
-    },
-    {
-     "id": 40995,
-     "code": "E3K",
-     "cat": "Fitness és alakbarát kis adag",
-     "day": "szerda",
-     "name": "Csirkemell gyros, zöldségekkel, rizzsel",
-     "veg": false,
-     "kcal": 375,
-     "price": "1395 Ft"
-    },
-    {
-     "id": 40997,
-     "code": "E3K",
-     "cat": "Fitness és alakbarát kis adag",
-     "day": "pentek",
-     "name": "Füstölt sajtos csirkemellrizottó",
-     "veg": false,
-     "kcal": 414,
-     "price": "965 Ft"
-    },
-    {
-     "id": 41003,
-     "code": "E4K",
-     "cat": "Fitness és alakbarát kis adag",
-     "day": "hetfo",
-     "name": "Bolognai spagetti zöldséggel gazdagon",
-     "veg": false,
-     "kcal": 564,
-     "price": "1360 Ft"
-    },
-    {
-     "id": 41005,
-     "code": "E4K",
-     "cat": "Fitness és alakbarát kis adag",
-     "day": "szerda",
-     "name": "Tojásos lecsó virslivel, bulgurral",
-     "veg": false,
-     "kcal": 408,
-     "price": "940 Ft"
-    },
-    {
-     "id": 41007,
-     "code": "E4K",
-     "cat": "Fitness és alakbarát kis adag",
-     "day": "pentek",
-     "name": "Tengeri halfilé pirított gombával, párolt zöldségköret",
-     "veg": false,
-     "kcal": 315,
-     "price": "1495 Ft"
-    },
-    {
-     "id": 41125,
-     "code": "AK",
-     "cat": "Kis adag",
-     "day": "hetfo",
-     "name": "Csirkemellel rakott kelkáposzta füstölt sajttal",
-     "veg": false,
-     "kcal": 612,
-     "price": "1485 Ft"
-    },
-    {
-     "id": 41127,
-     "code": "AK",
-     "cat": "Kis adag",
-     "day": "szerda",
-     "name": "Pulykamell vadasan, spagetti",
-     "veg": false,
-     "kcal": 519,
-     "price": "1375 Ft"
-    },
-    {
-     "id": 41129,
-     "code": "AK",
-     "cat": "Kis adag",
-     "day": "pentek",
-     "name": "Betyáros töltött csirkemell, rizi-bizi",
-     "veg": false,
-     "kcal": 630,
-     "price": "1490 Ft"
-    },
-    {
-     "id": 41137,
-     "code": "BK",
-     "cat": "Kis adag",
-     "day": "hetfo",
-     "name": "Tejszínes, tárkonyos csirkemell csíkok, spagetti , reszelt sajt",
-     "veg": false,
-     "kcal": 600,
-     "price": "1340 Ft"
-    },
-    {
-     "id": 41139,
-     "code": "BK",
-     "cat": "Kis adag",
-     "day": "szerda",
-     "name": "Házi túrógombóc, édes tejfölmártás",
-     "veg": true,
-     "kcal": 783,
-     "price": "1350 Ft"
-    },
-    {
-     "id": 41141,
-     "code": "BK",
-     "cat": "Kis adag",
-     "day": "pentek",
-     "name": "Bácskai rizseshús",
-     "veg": false,
-     "kcal": 636,
-     "price": "1245 Ft"
-    },
-    {
-     "id": 41148,
-     "code": "CK",
-     "cat": "Kis adag",
-     "day": "hetfo",
-     "name": "Marhapörkölt, tarhonya",
-     "veg": false,
-     "kcal": 579,
-     "price": "1590 Ft"
-    },
-    {
-     "id": 41150,
-     "code": "CK",
-     "cat": "Kis adag",
-     "day": "szerda",
-     "name": "Csirkemáj roston, burgonyapüré",
-     "veg": false,
-     "kcal": 579,
-     "price": "1240 Ft"
-    },
-    {
-     "id": 41152,
-     "code": "CK",
-     "cat": "Kis adag",
-     "day": "pentek",
-     "name": "Cigánypecsenye sertéstarjából, hagymás törtburgonya",
-     "veg": false,
-     "kcal": 828,
-     "price": "1460 Ft"
-    },
-    {
-     "id": 41158,
-     "code": "DK",
-     "cat": "Kis adag",
-     "day": "hetfo",
-     "name": "Gödöllői göngyölt sertésszelet, petrezselymes burgonya",
-     "veg": false,
-     "kcal": 588,
-     "price": "1320 Ft"
-    },
-    {
-     "id": 41160,
-     "code": "DK",
-     "cat": "Kis adag",
-     "day": "szerda",
-     "name": "Hagymás rostélyos, petrezselymes burgonya",
-     "veg": false,
-     "kcal": 642,
-     "price": "1595 Ft"
-    },
-    {
-     "id": 41162,
-     "code": "DK",
-     "cat": "Kis adag",
-     "day": "pentek",
-     "name": "Sült csirkecomb, rizi-bizi",
-     "veg": false,
-     "kcal": 483,
-     "price": "1240 Ft"
-    },
-    {
-     "id": 41168,
-     "code": "GK",
-     "cat": "Kis adag",
-     "day": "hetfo",
-     "name": "Tepsis pulykamell gombával, sajttal, baconnel, sült burgonya",
-     "veg": false,
-     "kcal": 520,
-     "price": "1520 Ft"
-    },
-    {
-     "id": 41170,
-     "code": "GK",
-     "cat": "Kis adag",
-     "day": "szerda",
-     "name": "Húsos rakott zöldbab",
-     "veg": false,
-     "kcal": 582,
-     "price": "1340 Ft"
-    },
-    {
-     "id": 41172,
-     "code": "GK",
-     "cat": "Kis adag",
-     "day": "pentek",
-     "name": "Görögös fetás csirkemell olivabogyóval, burgonyapüré",
-     "veg": false,
-     "kcal": 492,
-     "price": "1420 Ft"
-    },
-    {
-     "id": 41079,
-     "code": "F2K",
-     "cat": "Kis főzelék feltéttel",
-     "day": "hetfo",
-     "name": "Finomfőzelék, sült csirkemell",
-     "veg": false,
-     "kcal": 390,
-     "price": "1240 Ft"
-    },
-    {
-     "id": 41081,
-     "code": "F2K",
-     "cat": "Kis főzelék feltéttel",
-     "day": "szerda",
-     "name": "Tökfőzelék, Sertéspörkölt",
-     "veg": false,
-     "kcal": 441,
-     "price": "1340 Ft"
-    },
-    {
-     "id": 41083,
-     "code": "F2K",
-     "cat": "Kis főzelék feltéttel",
-     "day": "pentek",
-     "name": "Sárgaborsó főzelék, sült oldalas",
-     "veg": false,
-     "kcal": 858,
-     "price": "1265 Ft"
-    },
-    {
-     "id": 41089,
-     "code": "F3K",
-     "cat": "Kis főzelék feltéttel",
-     "day": "hetfo",
-     "name": "Finomfőzelék, kis bécsi szelet",
-     "veg": false,
-     "kcal": 540,
-     "price": "1240 Ft"
-    },
-    {
-     "id": 41091,
-     "code": "F3K",
-     "cat": "Kis főzelék feltéttel",
-     "day": "szerda",
-     "name": "Tökfőzelék, fasírt",
-     "veg": false,
-     "kcal": 480,
-     "price": "1385 Ft"
-    },
-    {
-     "id": 41093,
-     "code": "F3K",
-     "cat": "Kis főzelék feltéttel",
-     "day": "pentek",
-     "name": "Sárgaborsó főzelék, sült virsli",
-     "veg": false,
-     "kcal": 561,
-     "price": "1195 Ft"
-    },
-    {
-     "id": 41099,
-     "code": "F4K",
-     "cat": "Kis főzelék feltéttel",
-     "day": "hetfo",
-     "name": "Finomfőzelék, gombafasírt",
-     "veg": true,
-     "kcal": 459,
-     "price": "1220 Ft"
-    },
-    {
-     "id": 41101,
-     "code": "F4K",
-     "cat": "Kis főzelék feltéttel",
-     "day": "szerda",
-     "name": "Tökfőzelék, zöldségvagdalt",
-     "veg": true,
-     "kcal": 558,
-     "price": "1320 Ft"
-    },
-    {
-     "id": 41103,
-     "code": "F4K",
-     "cat": "Kis főzelék feltéttel",
-     "day": "pentek",
-     "name": "Sárgaborsó főzelék, Rántott sajt",
-     "veg": false,
-     "kcal": 690,
-     "price": "1245 Ft"
-    },
-    {
-     "id": 41388,
-     "code": "DKM",
-     "cat": "Kis menü (kis leves + kis főétel)",
-     "day": "hetfo",
-     "name": "Könnyű tejfölös zöldbableves, Óvári sertésborda, tepsis burgonyával, bébi répával",
-     "veg": false,
-     "kcal": 582,
-     "price": "2150 Ft"
-    },
-    {
-     "id": 41390,
-     "code": "DKM",
-     "cat": "Kis menü (kis leves + kis főétel)",
-     "day": "szerda",
-     "name": "Csontleves gazdagon zöldségekkel fitt tésztával, Grill csirkemell, sajtos rizzsel, paradicsommal",
-     "veg": false,
-     "kcal": 708,
-     "price": "2130 Ft"
-    },
-    {
-     "id": 41392,
-     "code": "DKM",
-     "cat": "Kis menü (kis leves + kis főétel)",
-     "day": "pentek",
-     "name": "Sütőtökkrémleves píritott tökmaggal (fitt), Muszaka",
-     "veg": false,
-     "kcal": 795,
-     "price": "2435 Ft"
-    },
-    {
-     "id": 41215,
-     "code": "KM",
-     "cat": "Kis menü (kis adag leves+kis adag főétel)",
-     "day": "hetfo",
-     "name": "Milla kedvence: Zöldborsós csirkeragu leves, Grízes tészta gyümölcsöntettel",
-     "veg": false,
-     "kcal": 792,
-     "price": "1950 Ft"
-    },
-    {
-     "id": 41217,
-     "code": "KM",
-     "cat": "Kis menü (kis adag leves+kis adag főétel)",
-     "day": "szerda",
-     "name": "Májgaluska leves, Pulykamell vadasan, spagetti",
-     "veg": false,
-     "kcal": 666,
-     "price": "1970 Ft"
-    },
-    {
-     "id": 41219,
-     "code": "KM",
-     "cat": "Kis menü (kis adag leves+kis adag főétel)",
-     "day": "pentek",
-     "name": "Gulyásleves, Máglyarakás",
-     "veg": false,
-     "kcal": 834,
-     "price": "2160 Ft"
-    }
-   ]
-  },
   {
    "year": 2026,
    "week": 49,
@@ -1694,6 +1130,560 @@
      "veg": true,
      "kcal": 813,
      "price": "1930 Ft"
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "week": 51,
+   "range": "2026.12.14–12.18",
+   "days": [
+    {
+     "key": "hetfo",
+     "label": "Hétfő",
+     "date": "2026.12.14."
+    },
+    {
+     "key": "szerda",
+     "label": "Szerda",
+     "date": "2026.12.16."
+    },
+    {
+     "key": "pentek",
+     "label": "Péntek",
+     "date": "2026.12.18."
+    }
+   ],
+   "items": [
+    {
+     "id": 42477,
+     "code": "SP1",
+     "cat": "Sport és egészség",
+     "day": "hetfo",
+     "name": "Bazsalikomos pestós csirkemell sült édesburgonyával, spenóttal",
+     "veg": false,
+     "kcal": 778,
+     "price": "2440 Ft"
+    },
+    {
+     "id": 42479,
+     "code": "SP1",
+     "cat": "Sport és egészség",
+     "day": "szerda",
+     "name": "Fűszeres csirkecombfilé színes sült zöldséghasábokkal, joghurtmártással",
+     "veg": false,
+     "kcal": 609,
+     "price": "2075 Ft"
+    },
+    {
+     "id": 42481,
+     "code": "SP1",
+     "cat": "Sport és egészség",
+     "day": "pentek",
+     "name": "Padlizsánnal sült csirkecomb fehérbabkrémmel, rizzsel",
+     "veg": false,
+     "kcal": 708,
+     "price": "2050 Ft"
+    },
+    {
+     "id": 42498,
+     "code": "L1K",
+     "cat": "Kis Leves",
+     "day": "hetfo",
+     "name": "Sertésragu leves",
+     "veg": false,
+     "kcal": 321,
+     "price": "865 Ft"
+    },
+    {
+     "id": 42500,
+     "code": "L1K",
+     "cat": "Kis Leves",
+     "day": "szerda",
+     "name": "Harcsa halászlé",
+     "veg": false,
+     "kcal": 258,
+     "price": "1070 Ft"
+    },
+    {
+     "id": 42502,
+     "code": "L1K",
+     "cat": "Kis Leves",
+     "day": "pentek",
+     "name": "Húsleves cérnametélttel",
+     "veg": false,
+     "kcal": 147,
+     "price": "820 Ft"
+    },
+    {
+     "id": 42509,
+     "code": "L2K",
+     "cat": "Kis Leves",
+     "day": "hetfo",
+     "name": "Sajtleves, pirított zsemlekockák",
+     "veg": true,
+     "kcal": 279,
+     "price": "755 Ft"
+    },
+    {
+     "id": 42511,
+     "code": "L2K",
+     "cat": "Kis Leves",
+     "day": "szerda",
+     "name": "Zöldségleves",
+     "veg": true,
+     "kcal": 54,
+     "price": "740 Ft"
+    },
+    {
+     "id": 42513,
+     "code": "L2K",
+     "cat": "Kis Leves",
+     "day": "pentek",
+     "name": "Zöldborsóleves",
+     "veg": true,
+     "kcal": 243,
+     "price": "760 Ft"
+    },
+    {
+     "id": 42519,
+     "code": "L3K",
+     "cat": "Kis Leves",
+     "day": "hetfo",
+     "name": "Banános őszibarack leves",
+     "veg": true,
+     "kcal": 321,
+     "price": "785 Ft"
+    },
+    {
+     "id": 42521,
+     "code": "L3K",
+     "cat": "Kis Leves",
+     "day": "szerda",
+     "name": "Erdei gyümölcsleves",
+     "veg": true,
+     "kcal": 324,
+     "price": "855 Ft"
+    },
+    {
+     "id": 42523,
+     "code": "L3K",
+     "cat": "Kis Leves",
+     "day": "pentek",
+     "name": "Görög gyümölcsleves",
+     "veg": true,
+     "kcal": 399,
+     "price": "895 Ft"
+    },
+    {
+     "id": 42848,
+     "code": "Z1K",
+     "cat": "Zero kis leves",
+     "day": "hetfo",
+     "name": "Hagymaleves gazdagon",
+     "veg": true,
+     "kcal": 165,
+     "price": "920 Ft"
+    },
+    {
+     "id": 42850,
+     "code": "Z1K",
+     "cat": "Zero kis leves",
+     "day": "szerda",
+     "name": "Karfiolkrémleves pirított szalonnával",
+     "veg": false,
+     "kcal": 373,
+     "price": "920 Ft"
+    },
+    {
+     "id": 42852,
+     "code": "Z1K",
+     "cat": "Zero kis leves",
+     "day": "pentek",
+     "name": "Borjúgulyás zöldséggel gazdagon",
+     "veg": false,
+     "kcal": 258,
+     "price": "1195 Ft"
+    },
+    {
+     "id": 42539,
+     "code": "E2K",
+     "cat": "Fitness és alakbarát kis adag",
+     "day": "hetfo",
+     "name": "Muszaka",
+     "veg": false,
+     "kcal": 522,
+     "price": "1360 Ft"
+    },
+    {
+     "id": 42541,
+     "code": "E2K",
+     "cat": "Fitness és alakbarát kis adag",
+     "day": "szerda",
+     "name": "Zöldséges csirkemell paprikás, teljes kiőrlésű durum tészta",
+     "veg": false,
+     "kcal": 537,
+     "price": "1340 Ft"
+    },
+    {
+     "id": 42543,
+     "code": "E2K",
+     "cat": "Fitness és alakbarát kis adag",
+     "day": "pentek",
+     "name": "Paradicsomos mozzarellás sült csirkemell, párolt rózsák",
+     "veg": false,
+     "kcal": 276,
+     "price": "1520 Ft"
+    },
+    {
+     "id": 42549,
+     "code": "E3K",
+     "cat": "Fitness és alakbarát kis adag",
+     "day": "hetfo",
+     "name": "Gombapaprikás, teljes kiőrlésű durum tészta",
+     "veg": true,
+     "kcal": 468,
+     "price": "1160 Ft"
+    },
+    {
+     "id": 42551,
+     "code": "E3K",
+     "cat": "Fitness és alakbarát kis adag",
+     "day": "szerda",
+     "name": "Fitt zöldborsófőzelék, omlós csirkemell",
+     "veg": false,
+     "kcal": 393,
+     "price": "1395 Ft"
+    },
+    {
+     "id": 42553,
+     "code": "E3K",
+     "cat": "Fitness és alakbarát kis adag",
+     "day": "pentek",
+     "name": "Töltött káposzta csirkemellel",
+     "veg": false,
+     "kcal": 297,
+     "price": "1295 Ft"
+    },
+    {
+     "id": 42559,
+     "code": "E4K",
+     "cat": "Fitness és alakbarát kis adag",
+     "day": "hetfo",
+     "name": "Tepsiben sült csirkemell édes-savanyú mártással, jázmin rizs",
+     "veg": false,
+     "kcal": 564,
+     "price": "1370 Ft"
+    },
+    {
+     "id": 42562,
+     "code": "E4K",
+     "cat": "Fitness és alakbarát kis adag",
+     "day": "pentek",
+     "name": "Zöldséges csirkehússal rakott kel",
+     "veg": false,
+     "kcal": 414,
+     "price": "1420 Ft"
+    },
+    {
+     "id": 42680,
+     "code": "AK",
+     "cat": "Kis adag",
+     "day": "hetfo",
+     "name": "Alföldi betyáros tál (kolbász, s.karaj, csirkemáj), rizi-bizi",
+     "veg": false,
+     "kcal": 729,
+     "price": "1340 Ft"
+    },
+    {
+     "id": 42682,
+     "code": "AK",
+     "cat": "Kis adag",
+     "day": "szerda",
+     "name": "Pulykamell szelet tejszínes gombamártás, jázmin rizs",
+     "veg": false,
+     "kcal": 573,
+     "price": "1520 Ft"
+    },
+    {
+     "id": 42684,
+     "code": "AK",
+     "cat": "Kis adag",
+     "day": "pentek",
+     "name": "Tejbegríz kakaóval",
+     "veg": true,
+     "kcal": 582,
+     "price": "1095 Ft"
+    },
+    {
+     "id": 42692,
+     "code": "BK",
+     "cat": "Kis adag",
+     "day": "hetfo",
+     "name": "Tiroli marharagu, burgonyagombóc",
+     "veg": false,
+     "kcal": 471,
+     "price": "1720 Ft"
+    },
+    {
+     "id": 42694,
+     "code": "BK",
+     "cat": "Kis adag",
+     "day": "szerda",
+     "name": "Házi túrógombóc, édes tejfölmártás",
+     "veg": true,
+     "kcal": 783,
+     "price": "1350 Ft"
+    },
+    {
+     "id": 42696,
+     "code": "BK",
+     "cat": "Kis adag",
+     "day": "pentek",
+     "name": "Bácskai rizseshús",
+     "veg": false,
+     "kcal": 633,
+     "price": "1240 Ft"
+    },
+    {
+     "id": 42703,
+     "code": "CK",
+     "cat": "Kis adag",
+     "day": "hetfo",
+     "name": "Mustáros tejfölben sült pulykamell, sült burgonya",
+     "veg": false,
+     "kcal": 558,
+     "price": "1520 Ft"
+    },
+    {
+     "id": 42705,
+     "code": "CK",
+     "cat": "Kis adag",
+     "day": "szerda",
+     "name": "Sólet, füstölt tarja",
+     "veg": false,
+     "kcal": 417,
+     "price": "1280 Ft"
+    },
+    {
+     "id": 42707,
+     "code": "CK",
+     "cat": "Kis adag",
+     "day": "pentek",
+     "name": "Csirkemell ananásszal, sonkával, sajttal sütve, jázmin rizs",
+     "veg": false,
+     "kcal": 588,
+     "price": "1420 Ft"
+    },
+    {
+     "id": 42713,
+     "code": "DK",
+     "cat": "Kis adag",
+     "day": "hetfo",
+     "name": "Olívával, fetával töltött sült csirkemell, vegyes köret (sült burg., párolt rizs)",
+     "veg": false,
+     "kcal": 622,
+     "price": "1440 Ft"
+    },
+    {
+     "id": 42715,
+     "code": "DK",
+     "cat": "Kis adag",
+     "day": "szerda",
+     "name": "Francia rakott burgonya",
+     "veg": true,
+     "kcal": 750,
+     "price": "1395 Ft"
+    },
+    {
+     "id": 42717,
+     "code": "DK",
+     "cat": "Kis adag",
+     "day": "pentek",
+     "name": "Baconos, hagymás sertésszelet, petrezselymes burgonya",
+     "veg": false,
+     "kcal": 669,
+     "price": "1420 Ft"
+    },
+    {
+     "id": 42723,
+     "code": "GK",
+     "cat": "Kis adag",
+     "day": "hetfo",
+     "name": "Székelykáposzta",
+     "veg": false,
+     "kcal": 468,
+     "price": "1280 Ft"
+    },
+    {
+     "id": 42725,
+     "code": "GK",
+     "cat": "Kis adag",
+     "day": "szerda",
+     "name": "Borjúpaprikás, galuska",
+     "veg": false,
+     "kcal": 675,
+     "price": "1620 Ft"
+    },
+    {
+     "id": 42727,
+     "code": "GK",
+     "cat": "Kis adag",
+     "day": "pentek",
+     "name": "Császármorzsa eperöntettel",
+     "veg": true,
+     "kcal": 768,
+     "price": "1375 Ft"
+    },
+    {
+     "id": 42634,
+     "code": "F2K",
+     "cat": "Kis főzelék feltéttel",
+     "day": "hetfo",
+     "name": "Lencsefőzelék, füstölt tarja",
+     "veg": false,
+     "kcal": 567,
+     "price": "1175 Ft"
+    },
+    {
+     "id": 42636,
+     "code": "F2K",
+     "cat": "Kis főzelék feltéttel",
+     "day": "szerda",
+     "name": "Zöldbabfőzelék, fasírt",
+     "veg": false,
+     "kcal": 558,
+     "price": "1295 Ft"
+    },
+    {
+     "id": 42638,
+     "code": "F2K",
+     "cat": "Kis főzelék feltéttel",
+     "day": "pentek",
+     "name": "Finomfőzelék, fasírt",
+     "veg": false,
+     "kcal": 522,
+     "price": "1255 Ft"
+    },
+    {
+     "id": 42644,
+     "code": "F3K",
+     "cat": "Kis főzelék feltéttel",
+     "day": "hetfo",
+     "name": "Lencsefőzelék, fasírt",
+     "veg": false,
+     "kcal": 666,
+     "price": "1240 Ft"
+    },
+    {
+     "id": 42646,
+     "code": "F3K",
+     "cat": "Kis főzelék feltéttel",
+     "day": "szerda",
+     "name": "Zöldbabfőzelék, Sertéspörkölt",
+     "veg": false,
+     "kcal": 519,
+     "price": "1295 Ft"
+    },
+    {
+     "id": 42648,
+     "code": "F3K",
+     "cat": "Kis főzelék feltéttel",
+     "day": "pentek",
+     "name": "Finomfőzelék, omlós csirkemell",
+     "veg": false,
+     "kcal": 465,
+     "price": "1295 Ft"
+    },
+    {
+     "id": 42654,
+     "code": "F4K",
+     "cat": "Kis főzelék feltéttel",
+     "day": "hetfo",
+     "name": "Lencsefőzelék, Rántott sajt",
+     "veg": true,
+     "kcal": 792,
+     "price": "1275 Ft"
+    },
+    {
+     "id": 42656,
+     "code": "F4K",
+     "cat": "Kis főzelék feltéttel",
+     "day": "szerda",
+     "name": "Zöldbabfőzelék, Rántott sajt",
+     "veg": true,
+     "kcal": 684,
+     "price": "1350 Ft"
+    },
+    {
+     "id": 42658,
+     "code": "F4K",
+     "cat": "Kis főzelék feltéttel",
+     "day": "pentek",
+     "name": "Finomfőzelék, Rántott sajt",
+     "veg": true,
+     "kcal": 648,
+     "price": "1275 Ft"
+    },
+    {
+     "id": 42943,
+     "code": "DKM",
+     "cat": "Kis menü (kis leves + kis főétel)",
+     "day": "hetfo",
+     "name": "Tavaszi zöldborsóleves, Sokmagvas rántott pulykamell, párolt burgonyával, zöldségekkel",
+     "veg": false,
+     "kcal": 675,
+     "price": "2265 Ft"
+    },
+    {
+     "id": 42945,
+     "code": "DKM",
+     "cat": "Kis menü (kis leves + kis főétel)",
+     "day": "szerda",
+     "name": "Májgaluska leves gazdagon zöldségekkel, Rántott gomba, burgonyapüré (light)",
+     "veg": false,
+     "kcal": 573,
+     "price": "1895 Ft"
+    },
+    {
+     "id": 42947,
+     "code": "DKM",
+     "cat": "Kis menü (kis leves + kis főétel)",
+     "day": "pentek",
+     "name": "Almás-barackos ribizli leves, Borjúpaprikás bulgurral",
+     "veg": false,
+     "kcal": 774,
+     "price": "2495 Ft"
+    },
+    {
+     "id": 42770,
+     "code": "KM",
+     "cat": "Kis menü (kis adag leves+kis adag főétel)",
+     "day": "hetfo",
+     "name": "Sertésragu leves, Négysajtos farfalle",
+     "veg": false,
+     "kcal": 966,
+     "price": "1995 Ft"
+    },
+    {
+     "id": 42772,
+     "code": "KM",
+     "cat": "Kis menü (kis adag leves+kis adag főétel)",
+     "day": "szerda",
+     "name": "Zöldségleves, Sült csirkecomb, kukoricás rizs",
+     "veg": false,
+     "kcal": 594,
+     "price": "1840 Ft"
+    },
+    {
+     "id": 42774,
+     "code": "KM",
+     "cat": "Kis menü (kis adag leves+kis adag főétel)",
+     "day": "pentek",
+     "name": "Zöldborsóleves, Pulykacomb vadas ragu, csavart tészta",
+     "veg": false,
+     "kcal": 825,
+     "price": "1975 Ft"
     }
    ]
   }
